@@ -358,3 +358,201 @@ body:not(.js-ready) .menu-button{display:none}
 @media(max-width:570px){.team-card{display:block}.team-portrait{height:auto;aspect-ratio:4/5;min-height:0}.team-card-copy{padding:25px}.team-card h3{font-size:28px}.team-role{font-size:12px}.team-biography{font-size:12px}.team-card:nth-child(2) .team-portrait>img{object-position:center 15%}}
 @media(max-width:380px){.team-card h3{font-size:26px}.team-card-copy{padding:22px}}
 @media print{.team-grid{gap:14px}.team-card{break-inside:avoid}.team-portrait{height:220px}.team-card-copy{padding:16px}.team-card h3{font-size:21px}.team-role{min-height:0}.team-biography{font-size:9px}.brics-logo-link>img{width:220px;height:220px}}
+
+/* Итоги кинофестиваля БРИКС+ */
+.brics-recap {
+  background: #edf3f5;
+  border-block: 1px solid var(--line);
+}
+.brics-recap-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(26px, 4vw, 60px);
+  padding: clamp(24px, 4vw, 55px);
+  border-radius: 3px;
+  background: var(--navy);
+  color: #edf9fc;
+}
+.brics-recap-intro .eyebrow {
+  color: var(--ice);
+  margin-bottom: 14px;
+}
+.brics-recap-intro h2 {
+  font-size: clamp(32px, 4.6vw, 64px);
+  color: #fff;
+}
+.brics-recap-dates {
+  color: var(--ice);
+  font-weight: 700;
+  margin-top: 15px;
+}
+.brics-recap-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+.brics-recap-photo figcaption {
+  color: #c3dbe4;
+  margin-top: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.brics-recap-stats,
+.brics-recap-winners,
+.brics-recap-special ul,
+.brics-recap-materials ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.brics-recap-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-block: 20px 42px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+.brics-recap-stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: clamp(13px, 3vw, 32px);
+}
+.brics-recap-stats li + li { border-left: 1px solid var(--line); }
+.brics-recap-stats strong {
+  color: var(--blue);
+  font-size: clamp(26px, 4vw, 49px);
+  letter-spacing: -.06em;
+  line-height: 1;
+}
+.brics-recap-stats span {
+  font-size: clamp(10px, 1.4vw, 13px);
+  line-height: 1.45;
+}
+.brics-recap h3 {
+  font-size: clamp(21px, 2.5vw, 30px);
+  letter-spacing: -.035em;
+}
+.brics-recap-venues,
+.brics-recap-materials {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 18px 32px;
+}
+.brics-recap-venues p,
+.brics-recap-awards > p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.brics-recap-venues strong { color: var(--ink); }
+.brics-recap-awards,
+.brics-recap-materials {
+  border-top: 1px solid var(--line);
+  margin-top: 34px;
+  padding-top: 32px;
+}
+.brics-recap-awards > p { margin-top: 10px; }
+.brics-recap-winners {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+.brics-recap-winners li {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #fff;
+  padding: 19px;
+}
+.brics-recap-winners h4 {
+  font-size: 17px;
+  line-height: 1.35;
+  margin: 14px 0 8px;
+}
+.brics-recap-winners p:last-child {
+  margin-top: auto;
+  color: var(--muted);
+  font-size: 12px;
+}
+.brics-recap-category {
+  min-height: 3em;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.brics-recap-special {
+  margin-top: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+.brics-recap-special summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 19px;
+  min-height: 48px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.brics-recap-special summary::-webkit-details-marker { display: none; }
+.brics-recap-special[open] summary .icon { transform: rotate(180deg); }
+.brics-recap-special ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.brics-recap-special li {
+  padding: 14px 19px;
+  border-top: 1px solid var(--line);
+}
+.brics-recap-special li span {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+.brics-recap-materials ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 22px;
+}
+.brics-recap-materials .text-link {
+  min-height: 44px;
+  padding-block: 7px;
+  font-size: 13px;
+}
+.project-brics .text-link:hover .icon { transform: translateY(3px); }
+
+@media (max-width: 980px) {
+  .brics-recap-winners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brics-recap-category { min-height: 0; }
+}
+@media (max-width: 760px) {
+  .brics-recap-feature,
+  .brics-recap-venues,
+  .brics-recap-materials { grid-template-columns: minmax(0, 1fr); }
+  .brics-recap-intro { max-width: 63ch; }
+  .brics-recap-stats { margin-block: 14px 26px; }
+  .brics-recap-awards,
+  .brics-recap-materials { margin-top: 25px; padding-top: 24px; }
+}
+@media (max-width: 520px) {
+  .brics-recap-winners,
+  .brics-recap-special ul,
+  .brics-recap-materials ul { grid-template-columns: minmax(0, 1fr); }
+  .brics-recap-winners h4 { margin-top: 9px; }
+}
+@media print {
+  .brics-recap-feature { background: #fff; }
+  .brics-recap-feature :is(h2, p, figcaption) { color: var(--ink); }
+  .brics-recap-feature,
+  .brics-recap-winners li { break-inside: avoid; }
+}

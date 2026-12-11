@@ -49,7 +49,7 @@
         });
       });
     }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
-    ['about', 'activity', 'projects', 'team', 'documents', 'contacts'].forEach((id) => {
+    ['about', 'activity', 'projects', 'brics-2026', 'team', 'documents', 'contacts'].forEach((id) => {
       const section = document.getElementById(id);
       if (section) observer.observe(section);
     });
