@@ -116,7 +116,11 @@
     photoCounter.textContent = (photoIndex + 1) + ' / ' + gallery.length;
   };
   if (typeof dialog.showModal === 'function') {
-    gallery.forEach((item, index) => {
+    document.querySelectorAll('[data-gallery], [data-gallery-preview]').forEach((item) => {
+      const index = item.hasAttribute('data-gallery-preview')
+        ? gallery.findIndex((galleryItem) => galleryItem.href === item.href)
+        : gallery.indexOf(item);
+      if (index === -1) return;
       item.addEventListener('click', (event) => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
